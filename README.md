@@ -7,7 +7,7 @@ This project builds an English-language Telegram shop bot that:
 - automatically checks Binance ID payments through Binance Pay history;
 - automatically checks USDT BEP20 transfers on BNB Smart Chain and USDT TRC20 transfers on TRON;
 - purchases from Canboso after payment is confirmed;
-- stores active payment requests and retained order history in SQLite.
+- stores active payment requests and retained order history in SQLite
 
 ## Product Sources
 
